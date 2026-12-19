@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0042-trapping-rain-water) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0042-trapping-rain-water) |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0015-3sum) |
 | [0229-majority-element-ii](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0229-majority-element-ii) |
 | [0455-assign-cookies](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kartikkumarsingh733-rgb/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
